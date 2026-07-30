@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "location_id": 1,
+        "name": "Perinthalmanna",
+        "category": "Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2281, 10.9760]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "location_id": 2,
+        "name": "Malappuram",
+        "category": "Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.0740, 11.0510]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "location_id": 3,
+        "name": "Pattambi",
+        "category": "Town"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.1887, 10.8050]
+      }
+    }
+  ]
+}
